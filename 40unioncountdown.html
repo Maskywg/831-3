@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>722同學會最終倒數</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* 新增 CSS，讓倒數方塊在小螢幕上能自適應 */
+        @media (max-width: 768px) {
+            .countdown-item {
+                flex: 1 1 0%;
+                min-width: 0;
+            }
+            .countdown-number {
+                font-size: 1.5rem; /* 24px */
+            }
+            .countdown-label {
+                font-size: 0.75rem; /* 12px */
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- 倒數計時器頁面，現在為預設顯示 -->
+    <div id="countdown-container" class="bg-gray-800 p-8 md:p-12 rounded-2xl shadow-lg border border-gray-700 max-w-2xl w-full">
+        <h1 class="text-4xl md:text-5xl font-bold text-center mb-6 text-yellow-400">722畢業40週年最終倒數</h1>
+        <p class="text-lg md:text-xl text-center text-gray-300 mb-8">
+            目標時間：2029年7月22日 中午12:00
+        </p>
+        
+        <div class="grid grid-cols-4 gap-2 md:gap-4 text-center">
+            <div class="bg-gray-700 p-4 rounded-xl countdown-item">
+                <div id="days" class="text-3xl md:text-5xl font-bold text-red-500 countdown-number">0</div>
+                <div class="text-sm md:text-lg text-gray-400 mt-2 countdown-label">天</div>
+            </div>
+            <div class="bg-gray-700 p-4 rounded-xl countdown-item">
+                <div id="hours" class="text-3xl md:text-5xl font-bold text-blue-500 countdown-number">0</div>
+                <div class="text-sm md:text-lg text-gray-400 mt-2 countdown-label">小時</div>
+            </div>
+            <div class="bg-gray-700 p-4 rounded-xl countdown-item">
+                <div id="minutes" class="text-3xl md:text-5xl font-bold text-green-500 countdown-number">0</div>
+                <div class="text-sm md:text-lg text-gray-400 mt-2 countdown-label">分鐘</div>
+            </div>
+            <div class="bg-gray-700 p-4 rounded-xl countdown-item">
+                <div id="seconds" class="text-3xl md:text-5xl font-bold text-purple-500 countdown-number">0</div>
+                <div class="text-sm md:text-lg text-gray-400 mt-2 countdown-label">秒</div>
+            </div>
+        </div>
+        
+        <!-- 新增 YouTube 影片區塊 -->
+        <div class="mt-8 text-center">
+            <h2 class="text-xl md:text-2xl font-bold text-yellow-400 mb-4">照片集1</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe class="w-full h-80 rounded-xl" src="https://www.youtube.com/embed/6UV0CbXCZt8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- 新增的「照片集2」影片區塊 -->
+        <div class="mt-8 text-center">
+            <h2 class="text-xl md:text-2xl font-bold text-yellow-400 mb-4">照片集2</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe class="w-full h-80 rounded-xl" src="https://www.youtube.com/embed/VmerzGp-4q8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        
+        <!-- 新增的「照片集3」影片區塊 -->
+        <div class="mt-8 text-center">
+            <h2 class="text-xl md:text-2xl font-bold text-yellow-400 mb-4">照片集3</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe class="w-full h-80 rounded-xl" src="https://www.youtube.com/embed/DEAZV9YaMGM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- 新增的「直播全記錄」影片區塊 -->
+        <div class="mt-8 text-center">
+            <h2 class="text-xl md:text-2xl font-bold text-yellow-400 mb-4">直播全記錄</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe class="w-full h-80 rounded-xl" src="https://www.youtube.com/embed/DBBzq7AjgqU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- 根據您的要求，這裡插入了新的新聞稿內容 -->
+        <div class="mt-12 p-8 rounded-xl bg-gray-700 text-left">
+            <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-4 text-center">
+                722同學會 新聞稿
+            </h2>
+            <p class="text-gray-300 mb-6 text-lg md:text-xl text-center">
+                發布日期：2025年8月31日
+            </p>
+            <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">
+                歲月無聲，情誼永存：熱烈慶祝722畢業40週年同學會盛大舉行！
+            </h3>
+            <p class="text-gray-200 mb-4">
+                2025年8月31日 — 在這個充滿回憶與期待的日子裡，我們即將迎來一個特別的時刻——722同學會畢業40週年。這不僅是一場單純的聚會，更是對我們共同走過的青春歲月、無價情誼的深情回顧與熱烈慶祝。
+            </p>
+            <p class="text-gray-200 mb-4">
+                回首四十年，歲月如梭，我們從懵懂少年蛻變為社會中堅，各自在不同領域書寫著精彩的人生篇章。然而，無論我們身在何方，心底總有一塊地方，留給了那段青蔥歲月，留給了那些曾經並肩作戰的同窗好友。
+            </p>
+            <p class="text-gray-200 mb-4">
+                本次同學會以「歲月無聲，情誼永存」為主題，旨在為同學們提供一個重溫舊夢、暢敘情誼的平台。活動將在輕鬆愉快的氛圍中進行，除了豐盛的晚宴，我們還將準備一系列驚喜環節，包括：
+            </p>
+            <ul class="list-disc list-inside text-gray-200 mb-4 space-y-2">
+                <li>「時光紀念冊」回顧展：精心挑選了老照片和珍貴影像，帶領大家穿越時空，重溫校園生活的點點滴滴。</li>
+                <li>「才藝秀」：鼓勵同學們勇敢上台，展現自己的才華，無論是歌唱、舞蹈還是樂器演奏，都是對青春最好的致敬。</li>
+                <li>「722榮譽榜」頒獎：表彰在各行各業取得傑出成就的同學，激勵大家繼續前行。</li>
+            </ul>
+            <p class="text-gray-200 mb-4">
+                籌備組代表表示：「我們從三年前就開始籌備這場盛會，從地點挑選、活動安排到細節設計，每一個環節都傾注了我們的心血。我們希望這次同學會不僅僅是一次簡單的聚餐，更是一次心靈的交流，讓大家感受到無論歲月如何變遷，我們的友誼永不褪色。」
+            </p>
+            <p class="text-gray-200 mb-4">
+                本次同學會將是我們共同回憶的盛典，也是我們繼續前行的動力。誠摯邀請所有722畢業的同學們踴躍參與，讓我們一起舉杯，為我們的青春、我們的友誼、我們的未來，獻上最真摯的祝福！
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // 設定最終倒數的日期和時間 (2029/7/22 中午12:00)
+        const endDate = new Date('2029-07-22T12:00:00');
+
+        // 立即執行一次，並每秒鐘更新一次倒數計時
+        updateCountdown();
+        setInterval(updateCountdown, 1000); 
+
+        function updateCountdown() {
+            const now = new Date();
+            const timeDifference = endDate.getTime() - now.getTime();
+
+            // 如果時間到了，顯示訊息
+            if (timeDifference <= 0) {
+                document.getElementById('days').innerText = "0";
+                document.getElementById('hours').innerText = "0";
+                document.getElementById('minutes').innerText = "0";
+                document.getElementById('seconds').innerText = "0"; 
+                document.querySelector('h1').innerText = "時間到了！";
+                return;
+            }
+
+            // 計算天、小時、分鐘、秒
+            const days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeDifference % (1000 * 60)) / 1000);
+
+            // 更新網頁上的數字
+            document.getElementById('days').innerText = days;
+            document.getElementById('hours').innerText = hours;
+            document.getElementById('minutes').innerText = minutes;
+            document.getElementById('seconds').innerText = seconds;
+        }
+
+    </script>
+
+</body>
+</html>
